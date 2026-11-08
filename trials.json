@@ -1,0 +1,6 @@
+{
+  "agent": "codex",
+  "trials": [
+    {"task": "roy-polymorph-cn", "model": "openai/gpt-6.1-sol"}
+  ]
+}

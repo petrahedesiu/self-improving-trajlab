@@ -1,0 +1,49 @@
+# Terminal-Bench 4.0 candidate pool for the lessons experiment.
+# Selection: author expert-time estimate between 1.5 and 6 hours, no GPU
+# (from each task's task.toml at harbor-framework/terminal-bench tag v4.0.0;
+# the full table is in tb4_tasks_meta.tsv). The 20 tasks actually used are
+# chosen by the calibration pass: run_experiment.py --calibrate-only, then --select 20.
+# One task per line; '#' lines are skipped.
+bun-sourcemap-leak
+foodstuff-beta-activity
+freecad-platform-drawing
+cad-model
+freecad-impeller
+freecad-spring-clip
+interleaved-vigenere
+layout-config-recreation
+layout-config-recreation2
+medical-claims-processing
+payments-pipeline-fix
+pretrain-shard-corruption
+protein-autointerp-disulfide
+sglang-qwen-burst
+uefi-bootkit
+vllm-deepseek-streaming
+vpp-loss-divergence
+cargo-flight-dispatch
+formal-crypto
+intrastat-meldung
+nextjs-performance
+roy-polymorph-cn
+shadow-relay
+legacy-utility-triage
+freight-dispatch-shift
+gsea-proteomics
+heat-pump-warranty
+kv-live-surgery
+mvcc-lsm-compaction
+production-planning
+risk-scorer-replay
+sound-change-cascade
+vba-userform-port
+vf2-speedup-networkx
+wdm-design
+ctr-optimization
+biped-contact-dynamics
+embedding-drift-monitor
+glycan-ms2-elucidation
+react-lead-form
+cumulative-layout-shift
+mp-checkpoint-consolidation
+wal-recovery-ordering
