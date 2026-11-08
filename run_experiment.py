@@ -542,10 +542,18 @@ def run_attempt(
         "--state-dir", args.state_dir, *extra,
     ]  # fmt: skip
     log(f"task {task_index + 1} {task} | scenario {scenario} | attempt {attempt}/{args.k}")
-    with (attempt_dir / "run_trial.log").open("w") as logfile:
-        proc = subprocess.run(cmd, stdout=logfile, stderr=subprocess.STDOUT, text=True)
-    record["run_trial_exit_code"] = proc.returncode
     results_path = attempt_dir / "trial" / "results.json"
+    if results_path.exists():
+        # run_trial.py finished this attempt but the experiment died before the
+        # record was saved (for example, killed during lesson extraction). Reuse
+        # the trial instead of paying for it again.
+        log("  reusing the finished trial found in the attempt directory")
+        record["run_trial_exit_code"] = None
+        record["reused_results"] = True
+    else:
+        with (attempt_dir / "run_trial.log").open("w") as logfile:
+            proc = subprocess.run(cmd, stdout=logfile, stderr=subprocess.STDOUT, text=True)
+        record["run_trial_exit_code"] = proc.returncode
     if not results_path.exists():
         record["error"] = f"run_trial.py exited {proc.returncode} without results.json (see run_trial.log)"
         record["finished_at"] = utc_now()
