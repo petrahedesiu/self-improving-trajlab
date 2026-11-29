@@ -1,0 +1,16 @@
+task,task_index,scenario,attempts_run,complete,first_pass_attempt,attempts_to_pass,pass_at_1,pass_at_k,retry_pass,lessons_bytes,read_lessons,read_lessons_known,best_reward,cost_usd,extractor_cost_usd,agent_steps_total,errors,key_leaks
+vpp-loss-divergence,1,A,1,True,1,1,1,1,,0,0,0,1.0,1.189,0,,0,0
+vpp-loss-divergence,1,P,4,True,,5,0,0,0,9416,4,4,0.0,3.39,0,,0,1
+vpp-loss-divergence,1,S,1,True,1,1,1,1,,937,1,1,1.0,3.455,0,,0,0
+foodstuff-beta-activity,2,A,1,True,1,1,1,1,,0,0,0,1.0,0.081,0,,0,0
+foodstuff-beta-activity,2,P,4,True,,5,0,0,0,9416,4,4,0.0,0.307,0,,0,0
+foodstuff-beta-activity,2,S,4,True,,5,0,0,0,937,4,4,0.0,0.292,0,,0,0
+uefi-bootkit,3,A,1,True,1,1,1,1,,0,0,0,1.0,2.873,0,,0,0
+uefi-bootkit,3,P,4,False,,5,0,0,0,9416,2,2,0.0,5.479,0,,2,0
+uefi-bootkit,3,S,1,True,1,1,1,1,,937,1,1,1.0,3.642,0,,0,0
+interleaved-vigenere,4,A,4,True,,5,0,0,0,0,0,0,0.0,13.568,0,,0,0
+interleaved-vigenere,4,P,1,True,1,1,1,1,,9416,1,1,1.0,0.85,0,,0,0
+interleaved-vigenere,4,S,2,True,2,2,0,1,1,937,2,2,1.0,1.401,0,,0,0
+shadow-relay,5,A,1,True,1,1,1,1,,0,0,0,1.0,0.371,0,,0,0
+shadow-relay,5,P,2,True,2,2,0,1,1,9416,2,2,1.0,2.227,0,,0,0
+shadow-relay,5,S,3,True,3,3,0,1,1,937,3,3,1.0,2.391,0,,0,0
